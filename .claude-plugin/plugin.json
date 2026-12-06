@@ -1,7 +1,7 @@
 {
   "name": "imap-mcp",
-  "version": "0.1.7",
-  "description": "Not on Gmail or Microsoft Outlook? Bring your IMAP email to Claude. Read and summarize messages, draft replies, organize folders and send via SMTP with your permission. For Yahoo Mail, OVH, GMX, Infomaniak and other compatible IMAP providers. Powered by Unipile’s GDPR-compliant, SOC 2 Type II-audited platform. Requires a Unipile account and connected IMAP mailbox; sending requires SMTP and write permission.",
+  "version": "0.1.8",
+  "description": "Not on Gmail or Microsoft Outlook? Bring your IMAP email to Claude. Read and summarize messages, draft replies, organize folders and send via SMTP with your permission. For Yahoo Mail, OVH, GMX, Infomaniak and other compatible IMAP providers. Powered by Unipile’s GDPR-compliant, SOC 2 Type II-audited platform.",
   "author": {
     "name": "Unipile",
     "url": "https://www.unipile.com"

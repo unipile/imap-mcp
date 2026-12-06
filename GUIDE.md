@@ -1,31 +1,32 @@
-# IMAP Connector — email and SMTP for Claude
-
-By Unipile.
+# IMAP Connector
 
 **Not on Gmail or Microsoft Outlook? Bring your IMAP email to Claude.**
 
-Use the mailbox you already have with Yahoo Mail, OVH, GMX, Infomaniak or another compatible IMAP provider. Read and summarize messages, prepare replies, organize folders and send email from Claude with your permission.
+Use Claude with the mailbox you already have — Yahoo Mail, OVH, GMX, Infomaniak, your company’s own domain, or another compatible IMAP provider.
 
-IMAP Connector is powered by Unipile’s hosted Model Context Protocol (MCP) server. It brings email workflows to Claude for users of other email providers; it does not claim feature parity with Claude’s Gmail or Microsoft integrations.
+## Make your inbox easier to manage
 
-Powered by Unipile’s GDPR-compliant, SOC 2 Type II-audited platform. See [Unipile security and compliance](https://www.unipile.com/security-compliance/) for the platform’s published commitments and how to request its audit report and DPA. These commitments concern Unipile’s platform; they do not extend its audit coverage to Claude or your email provider.
+- Catch up quickly: read and summarize emails and conversations.
+- Prepare thoughtful replies: ask Claude to draft a response for review or save it in your mailbox.
+- Work with attachments: retrieve attachments from selected emails.
+- Keep things organized: browse and manage folders, move messages, and mark emails as read or unread.
+- Send when you’re ready: send emails and drafts through your mailbox’s SMTP configuration, with your permission.
 
-## What you can do
+## Try asking
 
-- Catch up on email: ask Claude to read and summarize a selected set of messages or an email thread.
-- Prepare a reply: draft text for review, or save a draft in your mailbox when requested.
-- Work with attachments: retrieve an attachment from an email you select.
-- Organize your mailbox: browse folders, move messages and mark email as read or unread.
-- Send email when you ask: sending uses the SMTP configuration of your connected account and requires write permission.
+“Summarize my latest 10 emails and highlight what needs my attention.”
 
-Examples to try:
+“Read this conversation and prepare a reply. Don’t send it yet.”
 
-- “Summarize the latest 10 emails in my INBOX and list the questions people asked me.”
-- “Read this email thread and draft a reply here for me to review. Do not send it.”
-- “Show me the attachments on this email.”
-- “Mark these selected messages as read.”
+“Move these selected emails into my project folder.”
 
-Summaries and reply text are produced by Claude from the emails it retrieves. Mailbox permissions, provider limits and pagination determine what can be read; a summary of one page is not a complete mailbox audit.
+## Your mailbox, your permissions
+
+Connect your mailbox in Unipile, then authorize the connector in Claude. Read and write permissions are managed separately. Sending and mailbox changes require write access and your instruction.
+
+## Built on Unipile’s secure platform
+
+Powered by Unipile’s GDPR-compliant, SOC 2 Type II-audited platform. Security documentation and a Data Processing Agreement are available through [Unipile](https://www.unipile.com/security-compliance/).
 
 ## IMAP and SMTP providers
 
