@@ -1,6 +1,6 @@
 {
   "name": "imap-mcp",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Connect your IMAP email to Claude — including Yahoo Mail, OVH, GMX, Infomaniak and many other IMAP providers. Read and summarize messages, draft replies, organize folders and send via SMTP. Powered by Unipile’s MCP server. Requires a Unipile account and a compatible mailbox with IMAP enabled. SMTP setup and write permission are required for sending.",
   "author": {
     "name": "Unipile",
@@ -9,7 +9,7 @@
   "privacyPolicyUrl": "https://www.unipile.com/privacy-policy/",
   "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
-  "displayName": "IMAP Connector by Unipile",
+  "displayName": "IMAP Connector",
   "keywords": [
     "imap",
     "mcp",

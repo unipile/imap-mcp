@@ -34,7 +34,7 @@ Ask your administrator about the Unipile subscription or access arrangements req
 ## Connect in Claude
 
 1. In Unipile, open `/my-mcp-accounts` on your Dashboard and connect your mailbox through the generic IMAP provider. Configure SMTP if you want to send email.
-2. In the plugin's Connectors tab, connect **IMAP Connector by Unipile**. Alternatively, add a custom connector with `https://api.unipile.com/mcp/imap`.
+2. In the plugin's Connectors tab, connect **IMAP Connector**.
 3. Sign in through Unipile, select your application and Scope, and review the requested permissions. Read permission enables reading; write permission enables sending and mailbox changes.
 4. Ask Claude to list your IMAP accounts, then select the mailbox you want to use.
 
@@ -44,7 +44,7 @@ Never paste your mailbox password or Unipile API key into the conversation. Acco
 
 This module exposes email operations for accounts connected through Unipile's generic IMAP provider. It does not expose social messaging or calendar tools, or the native Gmail and Outlook provider tools. Read and write permissions are checked separately. Review the recipient, message and requested changes before authorizing an action; granting write permission alone is not a request to send an email.
 
-The IMAP module shares Unipile's OAuth consent and grant with the full MCP endpoint. It limits the tools exposed at `/mcp/imap`; it does not create an IMAP-only OAuth grant. The full MCP can still be added manually as a separate custom connector at `https://api.unipile.com/mcp`.
+The IMAP module uses Unipile's shared OAuth consent and grant. It limits the tools exposed by this plugin to IMAP email operations; the OAuth grant itself is not IMAP-only.
 
 [Privacy policy](https://www.unipile.com/privacy-policy/) · [Terms of use](https://www.unipile.com/terms-of-use/) · [Support](https://www.unipile.com/contact-us/)
 

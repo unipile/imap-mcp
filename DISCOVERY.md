@@ -1,6 +1,6 @@
 # IMAP MCP discovery copy
 
-Name: IMAP Connector by Unipile
+Name: IMAP Connector
 
 Subtitle: Read, draft and organize IMAP email with Claude.
 
