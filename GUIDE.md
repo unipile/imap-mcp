@@ -1,4 +1,4 @@
-# IMAP MCP — email and SMTP for Claude
+# IMAP Connector — email and SMTP for Claude
 
 By Unipile.
 
@@ -34,7 +34,7 @@ Ask your administrator about the Unipile subscription or access arrangements req
 ## Connect in Claude
 
 1. In Unipile, open `/my-mcp-accounts` on your Dashboard and connect your mailbox through the generic IMAP provider. Configure SMTP if you want to send email.
-2. In the plugin's Connectors tab, connect **IMAP MCP by Unipile**. Alternatively, add a custom connector with `https://api.unipile.com/mcp/imap`.
+2. In the plugin's Connectors tab, connect **IMAP Connector by Unipile**. Alternatively, add a custom connector with `https://api.unipile.com/mcp/imap`.
 3. Sign in through Unipile, select your application and Scope, and review the requested permissions. Read permission enables reading; write permission enables sending and mailbox changes.
 4. Ask Claude to list your IMAP accounts, then select the mailbox you want to use.
 

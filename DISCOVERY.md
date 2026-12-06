@@ -1,10 +1,10 @@
 # IMAP MCP discovery copy
 
-Name: IMAP MCP by Unipile
+Name: IMAP Connector by Unipile
 
 Subtitle: Read, draft and organize IMAP email with Claude.
 
-Description: Using Yahoo Mail, OVH, GMX, Infomaniak or another IMAP provider? Connect your mailbox through Unipile to read email, summarize selected messages, prepare replies and organize folders with Claude. Sending uses SMTP and requires write permission. A Unipile account, a connected mailbox and administrator-granted access are required. Provider access restrictions apply.
+Description: Connect your IMAP email to Claude — including Yahoo Mail, OVH, GMX, Infomaniak and many other IMAP providers. Read and summarize messages, draft replies, organize folders and send via SMTP. Powered by Unipile’s MCP server. Requires a Unipile account and a compatible mailbox with IMAP enabled. SMTP setup and write permission are required for sending.
 
 Search terms: IMAP MCP, email MCP server, SMTP MCP, Claude IMAP, Yahoo Mail IMAP, OVH email, GMX email, Infomaniak email, email summaries, draft replies, mailbox folders.
 

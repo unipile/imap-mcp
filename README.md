@@ -1,4 +1,4 @@
-# IMAP MCP by Unipile
+# IMAP Connector by Unipile
 
 Distribution package for the hosted IMAP/SMTP MCP endpoint. Setup and supported workflows: [GUIDE.md](GUIDE.md).
 
