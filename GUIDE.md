@@ -2,7 +2,13 @@
 
 By Unipile.
 
-IMAP MCP is a hosted Model Context Protocol connector by Unipile for working with IMAP email in Claude. Read messages, summarize selected emails, draft replies, browse attachments and organize folders. Sending uses SMTP and requires write permission.
+**Not on Gmail or Microsoft Outlook? Bring your IMAP email to Claude.**
+
+Use the mailbox you already have with Yahoo Mail, OVH, GMX, Infomaniak or another compatible IMAP provider. Read and summarize messages, prepare replies, organize folders and send email from Claude with your permission.
+
+IMAP Connector is powered by Unipile’s hosted Model Context Protocol (MCP) server. It brings email workflows to Claude for users of other email providers; it does not claim feature parity with Claude’s Gmail or Microsoft integrations.
+
+Powered by Unipile’s GDPR-compliant, SOC 2 Type II-audited platform. See [Unipile security and compliance](https://www.unipile.com/security-compliance/) for the platform’s published commitments and how to request its audit report and DPA. These commitments concern Unipile’s platform; they do not extend its audit coverage to Claude or your email provider.
 
 ## What you can do
 
@@ -34,7 +40,7 @@ Ask your administrator about the Unipile subscription or access arrangements req
 ## Connect in Claude
 
 1. In Unipile, open `/my-mcp-accounts` on your Dashboard and connect your mailbox through the generic IMAP provider. Configure SMTP if you want to send email.
-2. In the plugin's Connectors tab, connect **IMAP Connector**.
+2. Once available in the Claude directory, find **IMAP Connector** by Unipile in Plugins, open its page and connect the declared IMAP connector. Directory publication is currently awaiting Anthropic review.
 3. Sign in through Unipile, select your application and Scope, and review the requested permissions. Read permission enables reading; write permission enables sending and mailbox changes.
 4. Ask Claude to list your IMAP accounts, then select the mailbox you want to use.
 
@@ -49,6 +55,11 @@ The IMAP module uses Unipile's shared OAuth consent and grant. It limits the too
 [Privacy policy](https://www.unipile.com/privacy-policy/) · [Terms of use](https://www.unipile.com/terms-of-use/) · [Support](https://www.unipile.com/contact-us/)
 
 ## Frequently asked questions
+
+### My email provider is not Gmail or Microsoft. Can I use email in Claude?
+
+Yes, this connector is designed for compatible mailboxes available through IMAP, including addresses on your own domain. Your mailbox must already be connected through Unipile’s generic IMAP provider. SMTP is required for sending. It covers the email operations listed above; calendars, scheduled sends and dedicated follow-up workflows are not included.
+
 
 ### What is an IMAP MCP server?
 

@@ -1,7 +1,7 @@
 {
   "name": "imap-mcp",
-  "version": "0.1.6",
-  "description": "Connect your IMAP email to Claude — including Yahoo Mail, OVH, GMX, Infomaniak and many other IMAP providers. Read and summarize messages, draft replies, organize folders and send via SMTP. Powered by Unipile’s MCP server. Requires a Unipile account and a compatible mailbox with IMAP enabled. SMTP setup and write permission are required for sending.",
+  "version": "0.1.7",
+  "description": "Not on Gmail or Microsoft Outlook? Bring your IMAP email to Claude. Read and summarize messages, draft replies, organize folders and send via SMTP with your permission. For Yahoo Mail, OVH, GMX, Infomaniak and other compatible IMAP providers. Powered by Unipile’s GDPR-compliant, SOC 2 Type II-audited platform. Requires a Unipile account and connected IMAP mailbox; sending requires SMTP and write permission.",
   "author": {
     "name": "Unipile",
     "url": "https://www.unipile.com"
