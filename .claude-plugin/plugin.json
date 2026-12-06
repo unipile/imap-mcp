@@ -1,13 +1,13 @@
 {
   "name": "imap-mcp",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Read email, summarize your inbox, draft replies and organize IMAP mailboxes with Claude. Send via SMTP with write consent. Requires a Unipile account, a connected mailbox and administrator-granted access.",
   "author": {
     "name": "Unipile",
     "url": "https://www.unipile.com"
   },
   "privacyPolicyUrl": "https://www.unipile.com/privacy-policy/",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "displayName": "IMAP MCP by Unipile",
   "keywords": [
@@ -28,5 +28,8 @@
     "infomaniak"
   ],
   "supportUrl": "https://www.unipile.com/contact-us/",
-  "termsOfServiceUrl": "https://www.unipile.com/terms-of-use/"
+  "termsOfServiceUrl": "https://www.unipile.com/terms-of-use/",
+  "homepage": "https://github.com/unipile/imap-mcp",
+  "repository": "https://github.com/unipile/imap-mcp",
+  "documentationUrl": "https://github.com/unipile/imap-mcp/blob/main/GUIDE.md"
 }
