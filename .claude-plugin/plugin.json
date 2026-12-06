@@ -1,7 +1,7 @@
 {
   "name": "imap-mcp",
-  "version": "0.1.3",
-  "description": "Read email, summarize your inbox, draft replies and organize IMAP mailboxes with Claude. Send via SMTP with write consent. Requires a Unipile account, a connected mailbox and administrator-granted access.",
+  "version": "0.1.4",
+  "description": "IMAP MCP connects Claude to IMAP email through Unipile: read messages, summarize your inbox, draft replies and organize folders. Send via SMTP with write consent. Requires a Unipile account and mailbox access.",
   "author": {
     "name": "Unipile",
     "url": "https://www.unipile.com"

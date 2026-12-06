@@ -1,6 +1,8 @@
-# IMAP MCP by Unipile
+# IMAP MCP — email and SMTP for Claude
 
-Summarize your inbox, draft replies and organize email in your connected IMAP mailboxes with Claude.
+By Unipile.
+
+IMAP MCP is a hosted Model Context Protocol connector by Unipile for working with IMAP email in Claude. Read messages, summarize selected emails, draft replies, browse attachments and organize folders. Sending uses SMTP and requires write permission.
 
 ## What you can do
 
@@ -45,3 +47,29 @@ This module exposes email operations for accounts connected through Unipile's ge
 The IMAP module shares Unipile's OAuth consent and grant with the full MCP endpoint. It limits the tools exposed at `/mcp/imap`; it does not create an IMAP-only OAuth grant. The full MCP can still be added manually as a separate custom connector at `https://api.unipile.com/mcp`.
 
 [Privacy policy](https://www.unipile.com/privacy-policy/) · [Terms of use](https://www.unipile.com/terms-of-use/) · [Support](https://www.unipile.com/contact-us/)
+
+## Frequently asked questions
+
+### What is an IMAP MCP server?
+
+An IMAP MCP server exposes mailbox operations to an AI assistant through Model Context Protocol. This package connects to Unipile’s hosted endpoint; it does not run an IMAP server locally or provide email hosting.
+
+### Does IMAP MCP work with Yahoo Mail, OVH, GMX or Infomaniak?
+
+These are examples of IMAP mailbox use cases. A mailbox must support IMAP access under its provider’s settings and be connected through Unipile’s generic IMAP provider. Provider-specific availability and authentication restrictions apply; these examples are not certifications or claims of completed provider-specific testing.
+
+### Can I send email with MCP?
+
+Yes, when the connected mailbox has SMTP configured, the user grants write permission and requests the send. IMAP handles mailbox access; SMTP handles sending. Review recipients and content before sending.
+
+### Is this a free, standalone or local email server?
+
+No. This public repository distributes the connector configuration and guide. It requires the hosted Unipile service, a Unipile account, a connected mailbox and administrator-granted access. Subscription requirements depend on your application.
+
+### Which AI tools can use it?
+
+This distribution is prepared for Claude. The remote endpoint uses Streamable HTTP and OAuth; compatibility with other MCP clients must be verified individually. A public repository or catalogue scan is not evidence that a specific client’s sign-in flow has passed.
+
+### Does it retain data sent through MCP?
+
+There is no dedicated storage of data sent through MCP. Account synchronization may retain technical data. For the Claude submission, Unipile declares retention of data received from Claude as under 30 days. Connected-account credentials and other service records follow the linked privacy policy; this duration is not a blanket retention period for every Unipile record.
